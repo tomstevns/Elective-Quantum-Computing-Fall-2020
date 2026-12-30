@@ -1,3 +1,25 @@
+# Elective-Quantum-Computing-Fall-2020
+
+## Overview
+
+Course exercises on single-qubit gates and Qiskit circuits.
+
+## Repository Structure
+
+Quantum Computing/ and Jupyter notebooks
+
+## Getting Started
+
+Inspect the existing material and original instructions below. Current execution and dependency compatibility have not been independently verified.
+
+## Project Status and Limitations
+
+Educational or reference material; not presented as production-ready software or evidence of authorship of upstream code.
+
+## References and Attribution
+
+Original documentation is retained below, including upstream credits and instructions.
+
 # Elective Quantum Computing (Fall 2020)
 
 A small collection of **Jupyter notebooks** and exercises from an elective course in **quantum computing** (Fall 2020), with a practical focus on building intuition for **single-qubit gates** and basic circuit behavior using **Qiskit**.
@@ -33,3 +55,4 @@ This repository is mostly notebooks such as:
 ```bash
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+
